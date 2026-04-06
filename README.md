@@ -69,7 +69,7 @@ Deployment
 
 The project is deployed and can be accessed here:
 
-👉 https://your-vercel-link.vercel.app
+👉 https://finance-dashboard-omega-gules.vercel.app/
 
 Final Thoughts
 
