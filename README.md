@@ -38,7 +38,7 @@ The focus of this project is completely on frontend development — how the UI i
 Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/finance-dashboard.git
+git clone https://github.com/Piyushm89/finance-dashboard.git
 cd finance-dashboard
 
 
